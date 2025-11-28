@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Página principal de Perros</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container">
+				<h1 class="logo">Amigos Caninos</h1>
+				<nav class="main-nav">
+					<a href="#about">Sobre</a>
+					<a href="#breeds">Razas</a>
+					<a href="#gallery">Galería</a>
+					<a href="#contact">Contacto</a>
+					<button id="themeToggle" aria-label="Cambiar tema">🌙</button>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-content">
+					<h2>Conoce, cuida y ama a tu mejor amigo</h2>
+					<p>Consejos, razas populares y fotos adorables para inspirarte a adoptar o cuidar mejor a tu perro.</p>
+					<a class="btn" href="#breeds">Ver razas</a>
+				</div>
+			</section>
+
+			<section id="about" class="container about">
+				<h3>Sobre esta página</h3>
+				<p>Esta página ofrece información práctica sobre perros: características de razas, cuidados básicos y una galería de fotos para inspirarte.</p>
+			</section>
+
+			<section id="breeds" class="container breeds">
+				<h3>Razas populares</h3>
+				<div class="grid">
+					<article class="card">
+						<img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Labrador Retriever">
+						<h4>Labrador Retriever</h4>
+						<p>Amigable, activo y excelente con familias. Requiere ejercicio regular.</p>
+					</article>
+
+					<article class="card">
+						<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="Pastor Alemán">
+						<h4>Pastor Alemán</h4>
+						<p>Inteligente y leal. Necesita estimulación mental y entrenamiento constante.</p>
+					</article>
+
+					<article class="card">
+						<img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="Beagle">
+						<h4>Beagle</h4>
+						<p>Cariñoso y curioso. Ideal para hogares activos que le dediquen tiempo al juego.</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="gallery" class="container gallery">
+				<h3>Galería</h3>
+				<div class="gallery-grid">
+					<img class="gallery-item" src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=4" alt="Perro 1">
+					<img class="gallery-item" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=5" alt="Perro 2">
+					<img class="gallery-item" src="https://images.unsplash.com/photo-1525253086316-d0c936c814f8?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=6" alt="Perro 3">
+					<img class="gallery-item" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=7" alt="Perro 4">
+				</div>
+			</section>
+
+			<section id="contact" class="container contact">
+				<h3>Contacto</h3>
+				<p>¿Tienes una historia o foto para compartir? Escríbenos:</p>
+				<form id="contactForm">
+					<label>
+						Nombre
+						<input type="text" name="name" required />
+					</label>
+					<label>
+						Email
+						<input type="email" name="email" required />
+					</label>
+					<label>
+						Mensaje
+						<textarea name="message" rows="4" required></textarea>
+					</label>
+					<button class="btn" type="submit">Enviar</button>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<p>© 2025 Amigos Caninos — Página creada como ejemplo educativo.</p>
+			</div>
+		</footer>
+
+		<div id="modal" class="modal" aria-hidden="true">
+			<button id="modalClose" class="modal-close" aria-label="Cerrar">✕</button>
+			<img id="modalImg" src="" alt="">
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
